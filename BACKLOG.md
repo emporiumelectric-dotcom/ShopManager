@@ -2,7 +2,7 @@
 
 ## Open
 
-- [ ] Staff Leaderboard tab (owner-only). Built 2026-12-05 on branch `claude/staff-leaderboard`; NOT merged or deployed yet, waiting on the owner's go-ahead.
+- [ ] Staff Leaderboard tab (owner-only). Built 2026-12-05; owner said "Put it live", fast-forwarded to main (f32effe) and deployed via deploy-pages.yml the same day. Live login screen loads and connects. Open: one owner login on the installed app to confirm the tab, then move `prod-stable` to f32effe (still at 56e7c30).
   - Spec (owner, 2026-09-01): staff leaderboard, owner-only live activity feed, tap a name to see exactly how many entries they made; "jobs" = every transaction type (sales, stock-in, transfers).
   - New "Leaderboard" tab in the owner-only nav. Ranked board (podium for top 3, rank, entries, item lines, per-type split, bar vs leader), Today / This Week / This Month / Custom, tap a name for their type mix and latest 8 entries. Live activity card: latest 20 entries across both stores, refreshed every 30s while the tab is open and the app is in the foreground; a new entry also refreshes the board.
   - Replaces the Sep 8 Team Activity donut at the top of Reports (removed from Reports; its tests moved to `scripts/test-leaderboard.cjs`, 13/13).
