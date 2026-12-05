@@ -2,6 +2,14 @@
 
 ## Open
 
+- [ ] Staff Leaderboard tab (owner-only). Built 2026-12-05 on branch `claude/staff-leaderboard`; NOT merged or deployed yet, waiting on the owner's go-ahead.
+  - Spec (owner, 2026-09-01): staff leaderboard, owner-only live activity feed, tap a name to see exactly how many entries they made; "jobs" = every transaction type (sales, stock-in, transfers).
+  - New "Leaderboard" tab in the owner-only nav. Ranked board (podium for top 3, rank, entries, item lines, per-type split, bar vs leader), Today / This Week / This Month / Custom, tap a name for their type mix and latest 8 entries. Live activity card: latest 20 entries across both stores, refreshed every 30s while the tab is open and the app is in the foreground; a new entry also refreshes the board.
+  - Replaces the Sep 8 Team Activity donut at the top of Reports (removed from Reports; its tests moved to `scripts/test-leaderboard.cjs`, 13/13).
+  - Read-only: two `transactions` reads (+ `transaction_items`), no store filter, no table, migration, write path or Realtime publication change. Polling, not Realtime, on purpose.
+  - Not yet checked in a real browser on the installed PWA: do one owner login on a phone after deploy.
+  - Found while building: entries fell from 180 in Sep to 69 in Oct, 9 in Nov (all Lokesh) and 7 so far in Dec. The board will look thin until staff log entries again.
+
 - [ ] Deno-based contract tests for the `shop-write` Edge Function (phase 2 of checklist 1.3.7; deferred 2026-08-16).
   - The client-side suite landed 2026-08-16 (`scripts/test-*.cjs` via the `vm` harness, run by `node scripts/run-tests.cjs` and `.github/workflows/ci.yml`). It pins the client half of the wire contract; the server half is untested.
   - Wanted: the decision table in `supabase/functions/shop-write/index.ts` — token path vs PIN path vs `op:"login"` routing; `session_expired` vs `invalid_session` codes; token-path failures never writing `pin_attempts` (the lockout-DoS protection); `TABLE_FIELDS` / `pickFields` / `requiresCanDelete` gating.

@@ -209,6 +209,69 @@ tr:hover td{background:#FAFBFD}
 @media(max-width:380px){
   .navbtn{font-size:9.5px;padding:7px 2px}
 }
+/* ===== Staff leaderboard (owner-only tab) ===== */
+.lb-wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:1.1rem;align-items:start}
+.lb-side .card{position:sticky;top:76px}
+.lb-card{padding:0;overflow:hidden}
+.lb-hero{background:linear-gradient(135deg,var(--ink),#1c2A52);color:#fff;padding:1.2rem 1.4rem 1rem}
+.lb-title{font-family:'Space Grotesk',sans-serif;font-size:19px;font-weight:700;letter-spacing:-.01em;margin-bottom:.85rem}
+.lb-chips{display:flex;gap:6px;flex-wrap:wrap}
+.lb-chip{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;border-radius:20px;padding:7px 14px;font-size:12.5px;font-weight:600;cursor:pointer}
+.lb-chip.on{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.lb-custom{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.lb-custom label{font-size:11px;font-weight:700;color:rgba(255,255,255,.7);text-transform:uppercase}
+.lb-custom input{max-width:160px;padding:7px 9px;border-radius:8px;border:1px solid rgba(255,255,255,.3)}
+.lb-card>.loadwrap,.lb-card>.lb-empty{padding:1.6rem}
+.lb-empty{color:var(--faint);font-size:13px;text-align:center;padding:1.5rem}
+.lb-sum{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line2)}
+.lb-sum div{padding:12px 8px;text-align:center}
+.lb-sum div+div{border-left:1px solid var(--line2)}
+.lb-sum b{display:block;font-family:'JetBrains Mono',monospace;font-size:20px;color:var(--ink)}
+.lb-sum span{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.lb-podium{display:flex;justify-content:center;align-items:flex-end;gap:10px;padding:1.3rem 1rem .6rem}
+.lb-step{flex:1;max-width:170px;display:flex;flex-direction:column;align-items:center;gap:4px;border:1px solid var(--line);background:#fff;border-radius:var(--r-lg);padding:12px 8px 14px;cursor:pointer;font:inherit;color:inherit}
+.lb-step1{border-color:var(--gold);background:linear-gradient(180deg,#fff8dc,#fff 70%);padding-top:16px;padding-bottom:22px;box-shadow:0 6px 20px rgba(242,183,5,.18)}
+.lb-step2{padding-bottom:16px}
+.lb-medal{font-size:24px;line-height:1}
+.lb-step1 .lb-medal{font-size:30px}
+.lb-av{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--ink);color:var(--gold);font-family:'Space Grotesk',sans-serif;font-weight:700;flex-shrink:0;letter-spacing:.02em}
+.lb-pname{font-weight:700;font-size:13px;text-align:center;line-height:1.25;margin-top:2px}
+.lb-pnum{font-family:'JetBrains Mono',monospace;font-size:24px;font-weight:700;color:var(--ink);line-height:1.1}
+.lb-step1 .lb-pnum{font-size:30px}
+.lb-psub{font-size:11px;color:var(--muted)}
+.lb-list{padding:.4rem 1rem .2rem}
+.lb-row{border-bottom:1px solid var(--line2)}
+.lb-row:last-child{border-bottom:none}
+.lb-row.open{background:var(--porcelain);border-radius:var(--r-md);border-bottom-color:transparent;margin:4px -6px;padding:0 6px}
+.lb-rowhead{display:flex;align-items:center;gap:10px;width:100%;padding:11px 2px;border:none;background:none;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.lb-rank{width:30px;text-align:center;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:14px;color:var(--muted);flex-shrink:0}
+.lb-rank:not(:empty){font-size:18px}
+.lb-mid{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.lb-name{font-weight:700;font-size:14px}
+.lb-bar{height:6px;border-radius:3px;background:var(--line2);overflow:hidden}
+.lb-bar span{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--ink),var(--gold))}
+.lb-meta{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lb-total{font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:700;color:var(--ink);min-width:40px;text-align:right}
+.lb-caret{color:var(--faint);font-size:10px;width:12px}
+.lb-detail{padding:0 4px 12px 42px}
+.lb-mixrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.lb-mix{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 9px}
+.lb-mix b{font-family:'JetBrains Mono',monospace;font-size:14px}
+.lb-sub{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:4px 0 6px}
+.lb-erow{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px dashed var(--line);font-size:12.5px}
+.lb-emeta{flex:1;min-width:0;color:var(--ink-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-ewhen{color:var(--faint);font-family:'JetBrains Mono',monospace;font-size:11.5px;white-space:nowrap}
+.lb-note{font-size:11.5px;color:var(--faint);padding:.4rem 1.4rem 1.1rem}
+.lb-upd{font-family:'Inter',sans-serif;font-size:11.5px;font-weight:500;color:var(--faint)}
+.lb-feed{display:flex;flex-direction:column;max-height:70vh;overflow-y:auto;margin:-4px -4px 0;padding:0 4px}
+.lb-feeditem{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line2)}
+.lb-feeditem:last-child{border-bottom:none}
+.lb-fbody{flex:1;min-width:0;font-size:13px;display:flex;flex-direction:column;gap:3px}
+.lb-fbody .hist-type{font-size:10.5px;padding:2px 7px;margin-left:4px}
+.lb-fitems{font-size:12px;color:var(--ink-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-fmeta{font-size:11px;color:var(--faint)}
+@media(max-width:1060px){.lb-wrap{grid-template-columns:1fr}.lb-side .card{position:static}.lb-feed{max-height:none}}
+@media(max-width:860px){.lb-hero{padding:1rem 1rem .9rem}.lb-list{padding:.3rem .7rem .2rem}.lb-podium{gap:6px;padding:1rem .6rem .4rem}.lb-step{padding:10px 4px 12px}.lb-pname{font-size:12px}.lb-detail{padding-left:6px}.lb-note{padding:.4rem 1rem 1rem}.lb-chip{padding:8px 13px}}
 </style>
 
 </head>
@@ -357,7 +420,7 @@ var ST={
   siRows:[{id:1,itemId:null,name:"",qty:1}], siSupplier:"", siRef:"", siDate:TODAYKEY, siLocId:null,
   trRows:[{id:1,itemId:null,name:"",qty:1}], trFromId:null, trToId:null, trReqId:null,
   histQ:"", histFrom:"", histTo:"", loading:false, importStatus:"", switchModalOpen:false, editTxn:null,
-  taPeriod:"month", taFrom:"", taTo:"", taCacheKey:null, taRows:[], taExpanded:{}
+  lbPeriod:"month", lbFrom:"", lbTo:"", lbKey:null, lbRows:null, lbOpen:null, lbFeed:null, lbFeedAt:0, lbFeedErr:false, lbFeedTop:undefined, lbTimer:null
 };
 
 function G(id){return document.getElementById(id);}
@@ -479,15 +542,6 @@ async function fetchHistory(storeId){
       fromLocId:t.from_location_id,toLocId:t.to_location_id,
       items:(t.transaction_items||[]).map(function(li){return{id:li.id,itemId:li.item_id,name:li.item_name,qty:Number(li.qty),locationId:li.location_id};})};
   });
-}
-// Team Activity report only (owner-only Reports tab). Deliberately NOT
-// scoped to ST.storeId or ST.hist: ST.hist is capped at 300 rows and is
-// per-store, but this report needs the full period across BOTH locations
-// combined (per spec) -- so it's its own small, uncached read.
-async function fetchTeamActivity(fromDate,toDate){
-  var {data,error}=await sb.from("transactions").select("type,by_user,txn_date").gte("txn_date",fromDate).lte("txn_date",toDate);
-  if(error){console.error(error);toast("Couldn't load team activity — check connection.",true);return [];}
-  return data||[];
 }
 async function loadStoreData(storeId){
   ST.loading=true;render();
@@ -661,7 +715,7 @@ async function doLogin(){
   render();
   await loadStoreData(storeId);
 }
-function logout(){ST.user=null;ST.inv=[];ST.hist=[];ST.cart=[];ST.saleReqId=null;ST.siReqId=null;ST.trReqId=null;render();}
+function logout(){ST.lbRows=null;ST.lbKey=null;ST.lbFeed=null;ST.lbFeedTop=undefined;ST.lbOpen=null;ST.user=null;ST.inv=[];ST.hist=[];ST.cart=[];ST.saleReqId=null;ST.siReqId=null;ST.trReqId=null;render();}
 
 function renderMain(){
   var app=G("app");
@@ -696,7 +750,7 @@ function renderNav(){
   var nav=G("navarea");if(!nav)return;
   var isMobile=window.innerWidth<=860;
   var mainDefs=[{t:"dashboard",icon:"&#127968;",label:"Home"},{t:"inventory",icon:"&#128230;",label:"Stock"},{t:"sale",icon:"&#128722;",label:"Sale",badge:cc>0?cc:0},{t:"stockin",icon:"&#128229;",label:"Stock IN"},{t:"transfer",icon:"&#8651;",label:"Transfer"},{t:"history",icon:"&#128203;",label:"History"}];
-  var moreDefs=isOwner?[{t:"catalogue",icon:"&#9638;",label:"Catalogue"},{t:"import",icon:"&#11014;",label:"Import"},{t:"reports",icon:"&#128202;",label:"Reports"}]:[];
+  var moreDefs=isOwner?[{t:"catalogue",icon:"&#9638;",label:"Catalogue"},{t:"import",icon:"&#11014;",label:"Import"},{t:"leaderboard",icon:"&#127942;",label:"Leaderboard"},{t:"reports",icon:"&#128202;",label:"Reports"}]:[];
   var allDefs=mainDefs.concat(moreDefs);
   // On mobile, show main 6 items + a "More" dot-menu if there are owner items
   var showDefs=isMobile&&moreDefs.length?mainDefs:allDefs;
@@ -744,6 +798,7 @@ function renderTab(){
   else if(ST.tab==="history")renderHist(tc);
   else if(ST.tab==="import")renderImport(tc);
   else if(ST.tab==="reports")renderReports(tc);
+  else if(ST.tab==="leaderboard")renderLeaderboard(tc);
 }
 
 function openStoreSwitch(){
@@ -1663,29 +1718,24 @@ function findDuplicateGroups(){
   });
   return Object.values(groups).filter(function(g){return g.length>1;});
 }
-// ===== TEAM ACTIVITY REPORT =====
-// Owner-only. Reads public.transactions directly (no ST.hist reuse -- that's
-// capped at 300 rows AND scoped to one store; this report needs the full
-// period across both locations). All pure/no-DOM helpers live here so they
-// can be unit tested in isolation (scripts/test-team-activity.cjs); the
-// fetch + render/wiring functions that use ST/DOM follow further down.
-
-// Dataviz-validated categorical palette, fixed order, never cycled or
-// re-generated (an unlisted 9th person falls back to a neutral gray in
-// assignTeamActivityColors below, per the same rule).
-var TEAM_ACTIVITY_PALETTE=["#2a78d6","#eb6834","#1baf7a","#eda100","#e87ba4","#008300","#4a3aa7","#e34948"];
-
-// "Business day" boundary reused as-is from TODAYKEY (UTC calendar date --
-// see index.html top of file): this feature does not invent a new one.
-// Week start is a genuinely new concept this feature needs (nothing else in
-// the app has a week boundary) -- Monday, ISO-8601 style.
+// ===== STAFF LEADERBOARD =====
+// Owner-only tab: ranked staff leaderboard (who entered how many sales,
+// stock-ins and transfers, and how many item lines) plus a live activity
+// feed of the latest entries across both stores. Replaces the Sep 8 Team
+// Activity donut that used to sit at the top of the Reports tab.
 //
-// Week/month math derives from TODAYKEY itself (parsed back into a Date),
-// NOT a fresh `new Date()` call -- TODAYKEY is this app's single source of
-// truth for "today" (computed once at page load), and a second independent
-// `new Date()` here would silently disagree with it if the tab were left
-// open across a UTC midnight rollover. Deriving from TODAYKEY also makes
-// this deterministic/testable without mocking the system clock.
+// Read-only: two small reads of public.transactions (+ transaction_items),
+// no new table, no new write path, no migration. Both reads deliberately
+// skip the store_id filter so both locations are combined.
+//
+// Everything from this marker down to computeLeaderboardEnd is pure (no ST,
+// no DOM, no sb) so scripts/test-leaderboard.cjs can run it in a vm sandbox
+// with only TODAYKEY supplied.
+
+// "Business day" boundary reused as-is from TODAYKEY (UTC calendar date).
+// Week starts Monday (ISO-8601). Derived from TODAYKEY, not a fresh
+// new Date(), so it can't disagree with the rest of the app across a
+// midnight rollover and stays testable without mocking the clock.
 function computePeriodRange(period,customFrom,customTo){
   if(period==="today")return {from:TODAYKEY,to:TODAYKEY};
   var today=new Date(TODAYKEY+"T00:00:00.000Z");
@@ -1700,183 +1750,277 @@ function computePeriodRange(period,customFrom,customTo){
     var first=new Date(Date.UTC(today.getUTCFullYear(),today.getUTCMonth(),1));
     return {from:first.toISOString().slice(0,10),to:TODAYKEY};
   }
-  return {from:customFrom||TODAYKEY,to:customTo||TODAYKEY};
+  var f=customFrom||TODAYKEY,t=customTo||TODAYKEY;
+  if(f>t){var x=f;f=t;t=x;} // a reversed custom range still means "between these days"
+  return {from:f,to:t};
 }
 
-// rows: [{type,by_user,txn_date}]. Sorted descending by total (ties: stable,
-// insertion order -- "no special handling needed" per spec). A staff member
-// with zero rows in the period simply never gets a group -- nothing to
-// filter out. type is 'in'|'out' in production today; 'transfer' is included
-// defensively (grouped into .transfer) so this starts working the moment the
-// separately-tracked Transfer Stock bug (BACKLOG.md) is fixed, with no
-// change needed here.
-function aggregateTeamActivity(rows){
+// rows: [{id,type,by_user,txn_date,created_at,store_id,ref,supplier,
+//         transaction_items:[{qty}]}]
+// Returns one entry per person, ranked. Ranking: most entries first; ties
+// broken by more item lines, then name A-Z so the order never flickers.
+// Equal entries AND equal lines share a rank ("1, 2, 2, 4").
+// type 'out' = sale, 'in' = stock-in, 'transfer' = transfer; anything else
+// is counted under transfer rather than silently dropped.
+function aggregateLeaderboard(rows){
   var byPerson={};
-  rows.forEach(function(r){
-    var name=r.by_user||"Unknown";
-    if(!byPerson[name])byPerson[name]={name:name,total:0,out:0,in:0,transfer:0};
+  (rows||[]).forEach(function(r){
+    var name=(r.by_user&&String(r.by_user).trim())||"Unknown";
+    if(!byPerson[name])byPerson[name]={name:name,total:0,out:0,in:0,transfer:0,lines:0,last:"",entries:[]};
     var p=byPerson[name];
+    var lines=(r.transaction_items||[]).length;
     p.total++;
+    p.lines+=lines;
     if(r.type==="out")p.out++;
     else if(r.type==="in")p.in++;
     else p.transfer++;
+    var when=r.created_at||r.txn_date||"";
+    if(when>p.last)p.last=when;
+    p.entries.push({id:r.id,type:r.type,date:r.txn_date,at:r.created_at||"",storeId:r.store_id,ref:r.ref||"",supplier:r.supplier||"",lines:lines});
   });
-  return Object.keys(byPerson).map(function(k){return byPerson[k];}).sort(function(a,b){return b.total-a.total;});
+  var people=Object.keys(byPerson).map(function(k){
+    var p=byPerson[k];
+    p.entries.sort(function(a,b){return a.at<b.at?1:a.at>b.at?-1:0;});
+    return p;
+  });
+  people.sort(function(a,b){
+    if(b.total!==a.total)return b.total-a.total;
+    if(b.lines!==a.lines)return b.lines-a.lines;
+    return a.name<b.name?-1:a.name>b.name?1:0;
+  });
+  var rank=0;
+  people.forEach(function(p,i){
+    var prev=people[i-1];
+    if(!prev||prev.total!==p.total||prev.lines!==p.lines)rank=i+1;
+    p.rank=rank;
+  });
+  return people;
 }
 
-function assignTeamActivityColors(people){
-  return people.map(function(p,i){return Object.assign({},p,{color:TEAM_ACTIVITY_PALETTE[i]||"#9AA1AE"});});
+// "AH" for "Akshay Harde", "O" for "Owner", "?" for nothing.
+function staffInitials(name){
+  var parts=String(name||"").trim().split(/\s+/).filter(Boolean);
+  if(!parts.length)return "?";
+  var s=parts[0].charAt(0)+(parts.length>1?parts[parts.length-1].charAt(0):"");
+  return s.toUpperCase();
 }
 
-// angle in radians, 0 = 12 o'clock, clockwise (matches how the slice loop
-// in buildTeamActivityDonutSVG accumulates angles).
-function polarToXY(cx,cy,r,angle){
-  return {x:cx+r*Math.sin(angle),y:cy-r*Math.cos(angle)};
+// Human "how long ago" for the live feed. nowMs and isoTs both explicit so
+// it is testable; falls back to a short date past a week.
+function timeAgo(isoTs,nowMs){
+  var t=Date.parse(isoTs);
+  if(!isFinite(t))return "";
+  var s=Math.max(0,Math.round((nowMs-t)/1000));
+  if(s<45)return "just now";
+  var m=Math.round(s/60);
+  if(m<60)return m+" min ago";
+  var h=Math.round(m/60);
+  if(h<24)return h+" hr ago";
+  var d=Math.round(h/24);
+  if(d<7)return d+(d===1?" day ago":" days ago");
+  return new Date(t).toLocaleDateString("en-IN",{day:"numeric",month:"short"});
 }
 
-// One donut wedge as an SVG path `d`. A start===end angle (degenerate --
-// can happen transiently while data loads) still returns a finite,
-// zero-length path rather than NaN.
-function donutSlicePath(cx,cy,rOuter,rInner,startAngle,endAngle){
-  var p1=polarToXY(cx,cy,rOuter,startAngle);
-  var p2=polarToXY(cx,cy,rOuter,endAngle);
-  var p3=polarToXY(cx,cy,rInner,endAngle);
-  var p4=polarToXY(cx,cy,rInner,startAngle);
-  var large=(endAngle-startAngle)>Math.PI?1:0;
-  return ["M",p1.x,p1.y,"A",rOuter,rOuter,0,large,1,p2.x,p2.y,"L",p3.x,p3.y,"A",rInner,rInner,0,large,0,p4.x,p4.y,"Z"].join(" ");
-}
+var LB_TYPE_LABEL={out:"Sale",in:"Stock IN",transfer:"Transfer"};
+function lbTypeLabel(type){return LB_TYPE_LABEL[type]||"Entry";}
+var LB_MEDALS=["&#129351;","&#129352;","&#129353;"]; // gold, silver, bronze
+// computeLeaderboardEnd -- pure helpers above this line.
 
-// Builds the donut SVG for however many people have activity this period.
-// Special-cased at 1 person: a single A-command arc from angle 0 to 2*PI is
-// degenerate in SVG (start point === end point, nothing renders), so a lone
-// 100% slice is drawn as two concentric circles instead of a wedge path.
-function buildTeamActivityDonutSVG(people){
-  var size=180,cx=size/2,cy=size/2,rOuter=80,rInner=48;
-  if(people.length===0)return "";
-  if(people.length===1){
-    var only=people[0];
-    return '<svg viewBox="0 0 '+size+' '+size+'" width="'+size+'" height="'+size+'" role="img" aria-label="'+esc(only.name)+': 100%">'
-      +'<circle cx="'+cx+'" cy="'+cy+'" r="'+rOuter+'" fill="'+only.color+'"></circle>'
-      +'<circle cx="'+cx+'" cy="'+cy+'" r="'+rInner+'" fill="#fff"></circle>'
-      +'</svg>';
+// ---------- reads ----------
+// Paged like fetchItems: a long custom range can pass Supabase's per-request
+// row cap, and a silently cut list would under-count someone.
+async function fetchLeaderboardRows(fromDate,toDate){
+  var pageSize=1000,from=0,all=[];
+  while(true){
+    var {data,error}=await sb.from("transactions")
+      .select("id,type,by_user,txn_date,created_at,store_id,ref,supplier,transaction_items(qty)")
+      .gte("txn_date",fromDate).lte("txn_date",toDate)
+      .order("created_at",{ascending:false}).range(from,from+pageSize-1);
+    if(error){console.error(error);toast("Couldn't load the leaderboard — check connection.",true);return null;}
+    if(!data||!data.length)break;
+    all=all.concat(data);
+    if(data.length<pageSize)break;
+    from+=pageSize;
   }
-  var grandTotal=people.reduce(function(s,p){return s+p.total;},0)||1;
-  var angle=0;
-  var wedges=people.map(function(p){
-    var start=angle;
-    var end=angle+(p.total/grandTotal)*Math.PI*2;
-    angle=end;
-    var pct=Math.round(p.total/grandTotal*100);
-    return '<path d="'+donutSlicePath(cx,cy,rOuter,rInner,start,end)+'" fill="'+p.color+'" stroke="#fff" stroke-width="2" tabindex="0" data-ta-toggle="'+esc(p.name)+'" style="cursor:pointer"><title>'+esc(p.name)+': '+p.total+' ('+pct+'%)</title></path>';
-  }).join("");
-  return '<svg viewBox="0 0 '+size+' '+size+'" width="'+size+'" height="'+size+'" role="img" aria-label="Team activity by person">'+wedges+'</svg>';
+  return all;
+}
+async function fetchLiveFeed(){
+  var {data,error}=await sb.from("transactions")
+    .select("id,type,by_user,txn_date,created_at,store_id,ref,supplier,transaction_items(item_name,qty)")
+    .order("created_at",{ascending:false}).limit(20);
+  if(error){console.error(error);return null;} // silent: it retries every 30s
+  return data||[];
 }
 
-function teamActivityLegendHtml(people,grandTotal){
-  return people.map(function(p){
-    var pct=Math.round(p.total/grandTotal*100);
-    var expanded=!!ST.taExpanded[p.name];
-    var detail="";
-    if(expanded){
-      var ownTotal=p.total||1;
-      var rows=[
-        {label:"Sales",count:p.out},
-        {label:"Stock-in",count:p.in},
-        {label:"Transfers",count:p.transfer}
-      ];
-      detail='<div style="padding:8px 0 4px 26px;font-size:12.5px;color:var(--muted)">'
-        +rows.map(function(r){return '<div style="display:flex;justify-content:space-between;padding:3px 0"><span>'+r.label+'</span><span>'+r.count+' &middot; '+Math.round(r.count/ownTotal*100)+'%</span></div>';}).join("")
-        +'</div>';
-    }
-    return '<div class="ta-legend-row" data-ta-toggle="'+esc(p.name)+'" style="cursor:pointer;padding:8px 0;border-bottom:1px solid var(--line2)">'
-      +'<div style="display:flex;align-items:center;gap:10px"><span style="width:12px;height:12px;border-radius:3px;background:'+p.color+';flex-shrink:0"></span>'
-      +'<span style="flex:1;font-weight:600;font-size:13.5px">'+esc(p.name)+'</span>'
-      +'<span style="font-size:12.5px;color:var(--muted)">'+p.total+' &middot; '+pct+'%</span>'
-      +'<span style="color:var(--faint);font-size:11px">'+(expanded?"&#9650;":"&#9660;")+'</span></div>'
-      +detail+'</div>';
-  }).join("");
+// ---------- render ----------
+function lbStoreName(storeId){
+  var s=(ST.stores||[]).find(function(x){return x.id===storeId;});
+  return s?s.name:"";
 }
-
-function teamActivityPeriodControlHtml(){
+function lbAvatar(name,size){
+  size=size||34;
+  return '<span class="lb-av" style="width:'+size+'px;height:'+size+'px;font-size:'+Math.round(size*0.36)+'px">'+esc(staffInitials(name))+'</span>';
+}
+function lbPeriodControlHtml(){
   var periods=[["today","Today"],["week","This Week"],["month","This Month"],["custom","Custom"]];
-  var btns=periods.map(function(p){return '<button class="btn btnsm'+(ST.taPeriod===p[0]?" btnp":"")+'" data-ta-period="'+p[0]+'" style="margin-right:6px">'+p[1]+'</button>';}).join("");
-  var customRow=ST.taPeriod==="custom"
-    ?'<div style="margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap"><label style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase">From</label><input type="date" id="tafrom" value="'+esc(ST.taFrom)+'" style="max-width:160px"><label style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase">To</label><input type="date" id="tato" value="'+esc(ST.taTo)+'" style="max-width:160px"></div>'
+  var btns=periods.map(function(p){return '<button class="lb-chip'+(ST.lbPeriod===p[0]?" on":"")+'" data-lb-period="'+p[0]+'">'+p[1]+'</button>';}).join("");
+  var customRow=ST.lbPeriod==="custom"
+    ?'<div class="lb-custom"><label>From</label><input type="date" id="lbfrom" value="'+esc(ST.lbFrom)+'"><label>To</label><input type="date" id="lbto" value="'+esc(ST.lbTo)+'"></div>'
     :"";
-  return '<div style="margin-bottom:1rem">'+btns+customRow+'</div>';
+  return '<div class="lb-chips">'+btns+'</div>'+customRow;
 }
-
-// Top-level card for the Reports tab landing view. Owner-gated defensively
-// here too (not just by nav hiding the tab) -- mirrors this codebase's
-// stated stance that a UI-only gate is not a real gate (see shop-write's
-// requiresCanDelete comment).
-function teamActivityCardHtml(){
-  if(!ST.user||ST.user.role!=="owner")return "";
-  var range=computePeriodRange(ST.taPeriod,ST.taFrom,ST.taTo);
+function lbPodiumHtml(people){
+  var top=people.slice(0,3);
+  // visual order 2-1-3 so the winner stands in the middle
+  var order=top.length===3?[top[1],top[0],top[2]]:top;
+  return '<div class="lb-podium">'+order.map(function(p){
+    var place=p.rank<=3?p.rank:3;
+    return '<button class="lb-step lb-step'+place+'" data-lb-open="'+esc(p.name)+'">'
+      +'<div class="lb-medal">'+LB_MEDALS[place-1]+'</div>'
+      +lbAvatar(p.name,place===1?52:42)
+      +'<div class="lb-pname">'+esc(p.name)+'</div>'
+      +'<div class="lb-pnum">'+p.total+'</div>'
+      +'<div class="lb-psub">entries &middot; '+p.lines+' items</div>'
+      +'</button>';
+  }).join("")+'</div>';
+}
+function lbDetailHtml(p){
+  var mix=[["Sales",p.out,"tout"],["Stock IN",p.in,"tin"],["Transfers",p.transfer,"binfo"]].map(function(m){
+    return '<div class="lb-mix"><span class="hist-type '+m[2]+'">'+m[0]+'</span><b>'+m[1]+'</b></div>';
+  }).join("");
+  var recent=p.entries.slice(0,8).map(function(e){
+    var store=lbStoreName(e.storeId);
+    var extra=e.type==="in"&&e.supplier?" &middot; "+esc(e.supplier):(e.ref?" &middot; "+esc(e.ref):"");
+    return '<div class="lb-erow"><span class="hist-type '+(e.type==="in"?"tin":e.type==="out"?"tout":"binfo")+'">'+lbTypeLabel(e.type)+'</span>'
+      +'<span class="lb-emeta">'+e.lines+' item'+(e.lines===1?"":"s")+extra+(store?' &middot; '+esc(store):"")+'</span>'
+      +'<span class="lb-ewhen">'+esc(e.date||"")+'</span></div>';
+  }).join("");
+  return '<div class="lb-detail"><div class="lb-mixrow">'+mix+'</div>'
+    +'<div class="lb-sub">Latest entries'+(p.entries.length>8?' (8 of '+p.entries.length+')':"")+'</div>'+recent+'</div>';
+}
+function lbRowsHtml(people){
+  var max=people.length?people[0].total:1;
+  return people.map(function(p){
+    var open=ST.lbOpen===p.name;
+    var w=Math.max(4,Math.round(p.total/max*100));
+    return '<div class="lb-row'+(open?" open":"")+'">'
+      +'<button class="lb-rowhead" data-lb-open="'+esc(p.name)+'">'
+      +'<span class="lb-rank">'+(p.rank<=3?LB_MEDALS[p.rank-1]:"#"+p.rank)+'</span>'
+      +lbAvatar(p.name)
+      +'<span class="lb-mid"><span class="lb-name">'+esc(p.name)+'</span>'
+      +'<span class="lb-bar"><span style="width:'+w+'%"></span></span>'
+      +'<span class="lb-meta">'+p.out+' sales &middot; '+p.in+' stock-in &middot; '+p.transfer+' transfers &middot; '+p.lines+' items</span></span>'
+      +'<span class="lb-total">'+p.total+'</span>'
+      +'<span class="lb-caret">'+(open?"&#9650;":"&#9660;")+'</span>'
+      +'</button>'
+      +(open?lbDetailHtml(p):"")
+      +'</div>';
+  }).join("");
+}
+function lbFeedHtml(){
+  var head='<div class="ctitle"><span style="display:flex;align-items:center;gap:8px"><span class="livepulse'+(ST.lbFeedErr?" off":"")+'"></span>Live activity</span>'
+    +'<span class="lb-upd">'+(ST.lbFeedAt?"Updated "+timeAgo(new Date(ST.lbFeedAt).toISOString(),Date.now()):"Connecting...")+'</span></div>';
+  if(ST.lbFeed===null)return '<div class="card">'+head+'<div class="loadwrap"><span class="spinner"></span> Loading...</div></div>';
+  if(!ST.lbFeed.length)return '<div class="card">'+head+'<div class="lb-empty">No entries yet.</div></div>';
+  var now=Date.now();
+  var items=ST.lbFeed.map(function(t){
+    var lines=t.transaction_items||[];
+    var names=lines.slice(0,2).map(function(li){return esc(li.item_name)+" &times;"+Number(li.qty);}).join(", ")+(lines.length>2?" +"+(lines.length-2)+" more":"");
+    var store=lbStoreName(t.store_id);
+    return '<div class="lb-feeditem">'+lbAvatar(t.by_user||"?",30)
+      +'<div class="lb-fbody"><div><b>'+esc(t.by_user||"Unknown")+'</b> <span class="hist-type '+(t.type==="in"?"tin":t.type==="out"?"tout":"binfo")+'">'+lbTypeLabel(t.type)+'</span></div>'
+      +'<div class="lb-fitems">'+(names||"&mdash;")+'</div>'
+      +'<div class="lb-fmeta">'+(store?esc(store)+" &middot; ":"")+timeAgo(t.created_at,now)+'</div></div></div>';
+  }).join("");
+  return '<div class="card">'+head+'<div class="lb-feed">'+items+'</div></div>';
+}
+function renderLeaderboard(tc){
+  if(!ST.user||ST.user.role!=="owner"){tc.innerHTML="";return;} // a UI-only gate is not a real gate, but it is this view's gate
+  var range=computePeriodRange(ST.lbPeriod,ST.lbFrom,ST.lbTo);
   var key=range.from+"_"+range.to;
-  var body;
-  if(ST.taCacheKey!==key){
-    body='<div class="loadwrap"><span class="spinner"></span> Loading team activity...</div>';
+  var board;
+  if(ST.lbKey!==key||ST.lbRows===null){
+    board='<div class="loadwrap"><span class="spinner"></span> Loading leaderboard...</div>';
   }else{
-    var people=assignTeamActivityColors(aggregateTeamActivity(ST.taRows));
+    var people=aggregateLeaderboard(ST.lbRows);
     if(!people.length){
-      body='<div style="color:var(--faint);font-size:13px;text-align:center;padding:1.5rem">No sales, stock-in, or transfers recorded in this period.</div>';
+      board='<div class="lb-empty">No sales, stock-in or transfers entered in this period yet.</div>';
     }else{
-      var grandTotal=people.reduce(function(s,p){return s+p.total;},0);
-      body='<div style="display:flex;gap:1.5rem;flex-wrap:wrap;align-items:flex-start">'
-        +'<div>'+buildTeamActivityDonutSVG(people)+'</div>'
-        +'<div style="flex:1;min-width:220px">'+teamActivityLegendHtml(people,grandTotal)+'</div>'
-        +'</div>'
-        +(people.every(function(p){return p.transfer===0;})?'<div style="font-size:11px;color:var(--faint);margin-top:10px">Transfers show 0 for everyone — the Transfer Stock feature is separately tracked as broken in BACKLOG.md, not a bug in this report.</div>':"");
+      var entries=people.reduce(function(s,p){return s+p.total;},0);
+      var lines=people.reduce(function(s,p){return s+p.lines;},0);
+      board='<div class="lb-sum"><div><b>'+entries+'</b><span>entries</span></div><div><b>'+lines+'</b><span>items</span></div><div><b>'+people.length+'</b><span>staff</span></div></div>'
+        +lbPodiumHtml(people)
+        +'<div class="lb-list">'+lbRowsHtml(people)+'</div>'
+        +'<div class="lb-note">Tap a name to see their entries. Both stores combined.</div>';
     }
   }
-  return '<div class="card"><div class="ctitle">Team Activity</div>'+teamActivityPeriodControlHtml()+body+'</div>';
+  tc.innerHTML='<div class="lb-wrap"><div class="lb-main"><div class="card lb-card"><div class="lb-hero"><div class="lb-title">&#127942; Staff Leaderboard</div>'+lbPeriodControlHtml()+'</div>'+board+'</div></div>'
+    +'<div class="lb-side">'+lbFeedHtml()+'</div></div>';
+  wireLeaderboard(tc);
+  ensureLeaderboardData();
+  startLiveFeed();
 }
-
-// Fires the read exactly once per distinct period (cache key = the resolved
-// date range). Sets ST.taCacheKey BEFORE awaiting so a second renderTab()
-// call for the same period (e.g. from an unrelated state change while the
-// fetch is in flight) doesn't start a duplicate request -- same in-flight-
-// guard shape already used for login/re-auth in this file. If the period is
-// switched again before the first fetch resolves, that response is now
-// stale (ST.taCacheKey no longer matches) and is dropped instead of
-// clobbering the newer one.
-async function ensureTeamActivityData(){
-  if(!ST.user||ST.user.role!=="owner")return;
-  var range=computePeriodRange(ST.taPeriod,ST.taFrom,ST.taTo);
-  var key=range.from+"_"+range.to;
-  if(ST.taCacheKey===key)return;
-  ST.taCacheKey=key;
-  var rows=await fetchTeamActivity(range.from,range.to);
-  if(ST.taCacheKey!==key)return; // a newer period took over while this was in flight
-  ST.taRows=rows;
-  renderTab();
-}
-
-// Scoped to tc (the Reports tab container), not document -- matches this
-// file's existing convention of scoping querySelectorAll to the container
-// that was just written (e.g. openStoreSwitch's `ml.querySelectorAll(...)`)
-// rather than querying the whole page.
-function wireTeamActivityHandlers(tc){
-  if(!ST.user||ST.user.role!=="owner")return;
-  tc.querySelectorAll("[data-ta-period]").forEach(function(btn){
+function wireLeaderboard(tc){
+  tc.querySelectorAll("[data-lb-period]").forEach(function(btn){
     btn.onclick=function(){
-      ST.taPeriod=this.dataset.taPeriod;
-      if(ST.taPeriod!=="custom"){ST.taFrom="";ST.taTo="";}
+      ST.lbPeriod=this.dataset.lbPeriod;
+      if(ST.lbPeriod!=="custom"){ST.lbFrom="";ST.lbTo="";}
+      ST.lbOpen=null;
       renderTab();
-      ensureTeamActivityData();
     };
   });
-  var fromInput=G("tafrom"),toInput=G("tato");
-  if(fromInput)fromInput.onchange=function(){ST.taFrom=this.value;renderTab();ensureTeamActivityData();};
-  if(toInput)toInput.onchange=function(){ST.taTo=this.value;renderTab();ensureTeamActivityData();};
-  tc.querySelectorAll("[data-ta-toggle]").forEach(function(el){
+  var f=G("lbfrom"),t=G("lbto");
+  if(f)f.onchange=function(){ST.lbFrom=this.value;renderTab();};
+  if(t)t.onchange=function(){ST.lbTo=this.value;renderTab();};
+  tc.querySelectorAll("[data-lb-open]").forEach(function(el){
     el.onclick=function(){
-      var name=this.dataset.taToggle;
-      ST.taExpanded[name]=!ST.taExpanded[name];
+      var name=this.dataset.lbOpen;
+      ST.lbOpen=ST.lbOpen===name?null:name;
       renderTab();
+      if(ST.lbOpen){var row=tc.querySelector(".lb-row.open");if(row&&row.scrollIntoView)row.scrollIntoView({block:"nearest",behavior:"smooth"});}
     };
   });
+}
+// One read per distinct period. Key set before the await so a duplicate
+// render doesn't start a second request, and a stale response (period
+// switched mid-flight) is dropped instead of clobbering the newer one.
+async function ensureLeaderboardData(force){
+  if(!ST.user||ST.user.role!=="owner")return;
+  var range=computePeriodRange(ST.lbPeriod,ST.lbFrom,ST.lbTo);
+  var key=range.from+"_"+range.to;
+  if(ST.lbKey===key&&!force)return;
+  ST.lbKey=key;
+  if(!force)ST.lbRows=null;
+  var rows=await fetchLeaderboardRows(range.from,range.to);
+  if(ST.lbKey!==key)return;
+  if(rows===null){if(!force){ST.lbKey=null;ST.lbRows=[];}return;}
+  ST.lbRows=rows;
+  if(ST.tab==="leaderboard")renderTab();
+}
+// Live feed: refreshes every 30s while the Leaderboard tab is open and the
+// app is in the foreground. A new entry also refreshes the board's counts.
+// Polling, not Supabase Realtime, so no database publication change.
+var LB_FEED_MS=30000;
+async function refreshLiveFeed(){
+  if(ST.tab!=="leaderboard"||!ST.user||ST.user.role!=="owner")return;
+  var rows=await fetchLiveFeed();
+  if(rows===null){ST.lbFeedErr=true;if(ST.lbFeed===null)ST.lbFeed=[];}
+  else{
+    var newest=rows[0]?rows[0].id:null;
+    var changed=ST.lbFeedTop!==undefined&&newest!==ST.lbFeedTop;
+    ST.lbFeed=rows;ST.lbFeedTop=newest;ST.lbFeedErr=false;ST.lbFeedAt=Date.now();
+    if(changed)ensureLeaderboardData(true);
+  }
+  if(ST.tab==="leaderboard")renderTab();
+}
+function startLiveFeed(){
+  if(ST.lbTimer)return;
+  refreshLiveFeed();
+  ST.lbTimer=setInterval(function(){
+    if(ST.tab!=="leaderboard"||!ST.user){clearInterval(ST.lbTimer);ST.lbTimer=null;return;}
+    if(document.visibilityState==="hidden")return;
+    refreshLiveFeed();
+  },LB_FEED_MS);
 }
 
 function renderReports(tc){
@@ -1895,13 +2039,10 @@ function renderReports(tc){
     var total=g.reduce(function(s,i){return s+i.qty;},0);
     return "<div style='margin-bottom:10px;border:1px solid #f0f0f0;border-radius:8px;padding:8px'><table><tbody>"+rows+"</tbody></table><div style='font-size:11px;color:#888;padding:4px 4px 0'>Will merge into one row, qty "+total+"</div></div>";
   }).join("");
-  tc.innerHTML=teamActivityCardHtml()
-    +'<div class="mgrid"><div class="metric"><div class="mlabel">Total Items</div><div class="mval">'+ST.inv.length.toLocaleString("en-IN")+'</div></div><div class="metric"><div class="mlabel">Sale Entries</div><div class="mval">'+outE+'</div></div><div class="metric"><div class="mlabel">Stock IN</div><div class="mval">'+inE+'</div></div><div class="metric"><div class="mlabel">Negative Stock</div><div class="mval danger">'+negItems.length+'</div></div></div><div class="card"><div class="ctitle">Items by category &mdash; '+esc(ST.storeName)+'</div>'+(bars||"<div style='color:#aaa;font-size:13px'>No items yet.</div>")+'</div>'
+  tc.innerHTML='<div class="mgrid"><div class="metric"><div class="mlabel">Total Items</div><div class="mval">'+ST.inv.length.toLocaleString("en-IN")+'</div></div><div class="metric"><div class="mlabel">Sale Entries</div><div class="mval">'+outE+'</div></div><div class="metric"><div class="mlabel">Stock IN</div><div class="mval">'+inE+'</div></div><div class="metric"><div class="mlabel">Negative Stock</div><div class="mval danger">'+negItems.length+'</div></div></div><div class="card"><div class="ctitle">Items by category &mdash; '+esc(ST.storeName)+'</div>'+(bars||"<div style='color:#aaa;font-size:13px'>No items yet.</div>")+'</div>'
     +'<div class="card"><div class="ctitle"><span>Duplicate items ('+dupGroups.length+' group'+(dupGroups.length===1?"":"s")+')</span>'+(dupGroups.length?'<button class="btn btnsm btnd" id="mergeallbtn">Merge all duplicates</button>':"")+'</div>'+(dupGroups.length?'<div style="font-size:12px;color:#666;margin-bottom:10px">Items with the exact same name (ignoring case/spacing). Merging sums their quantities into one row and removes the rest. Showing '+Math.min(30,dupGroups.length)+' of '+dupGroups.length+'.</div>'+dupHtml:"<div style='color:#aaa;font-size:13px'>No duplicate names found.</div>")+'<div id="dupstatus"></div></div>'
     +(negItems.length?'<div class="card"><div class="ctitle">Negative stock ('+negItems.length+')</div><div class="twrap"><table><thead><tr><th>Item</th><th>Category</th><th>Qty</th></tr></thead><tbody>'+negRows+'</tbody></table></div></div>':"");
   if(dupGroups.length)G("mergeallbtn").onclick=mergeAllDuplicates;
-  wireTeamActivityHandlers(tc);
-  ensureTeamActivityData();
 }
 async function mergeAllDuplicates(){
   var groups=findDuplicateGroups();
